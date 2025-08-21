@@ -33,6 +33,7 @@ Some of these are not _true_ RTOSs:
 | [RTIC]     | ✅          | ✅                 | MIT OR Apache-2.0          | en, ru      |
 | [Tock]     | ✅          | Partial            | MIT OR Apache-2.0          | en          |
 | [tornado]  | ✅          | ❌                 | Apache-2.0 OR MulanPSL-2.0 | zh          |
+| [vivoblueos]  | ✅       | ❌                 | Apache-2.0                 | en, zh      |
 | [Wasefire] | ✅          | ❌                 | Apache-2.0                 | en          |
 | [zephyr]   | ❌          | ✅                 | Apache-2.0                 | en          |
 | [zephyr-project]   | ❌          | ✅                 | Apache-2.0                 | en          |
@@ -56,6 +57,7 @@ Some of these are not _true_ RTOSs:
 | [RTIC]     | [![GitHub stars](https://img.shields.io/github/stars/rtic-rs/cortex-m-rtic)](https://github.com/rtic-rs/cortex-m-rtic/stargazers) | [![GitHub forks](https://img.shields.io/github/forks/rtic-rs/cortex-m-rtic)](https://github.com/rtic-rs/cortex-m-rtic/network) | [![GitHub issues](https://img.shields.io/github/issues/rtic-rs/cortex-m-rtic)](https://github.com/rtic-rs/cortex-m-rtic/issues) |
 | [Tock]     | [![GitHub stars](https://img.shields.io/github/stars/tock/tock)](https://github.com/tock/tock/stargazers) | [![GitHub forks](https://img.shields.io/github/forks/tock/tock)](https://github.com/tock/tock/network) | [![GitHub issues](https://img.shields.io/github/issues/tock/tock)](https://github.com/tock/tock/issues) |
 | [tornado]  | [![GitHub stars](https://img.shields.io/github/stars/HUST-OS/tornado-os)](https://github.com/HUST-OS/tornado-os/stargazers) | [![GitHub forks](https://img.shields.io/github/forks/HUST-OS/tornado-os)](https://github.com/HUST-OS/tornado-os/network) | [![GitHub issues](https://img.shields.io/github/issues/HUST-OS/tornado-os)](https://github.com/HUST-OS/tornado-os/issues) |
+| [vivoblueos] | [![GitHub stars](https://img.shields.io/github/stars/vivoblueos/kernel)](https://github.com/vivoblueos/kernel/stargazers) | [![GitHub forks](https://img.shields.io/github/forks/vivoblueos/kernel)](https://github.com/vivoblueos/kernel/network) | [![GitHub issues](https://img.shields.io/github/issues/vivoblueos/kernel)](https://github.com/vivoblueos/kernel/issues) |
 | [Wasefire] | [![GitHub stars](https://img.shields.io/github/stars/google/wasefire)](https://github.com/google/wasefire/stargazers) | [![GitHub forks](https://img.shields.io/github/forks/google/wasefire)](https://github.com/google/wasefire/network) | [![GitHub issues](https://img.shields.io/github/issues/google/wasefire)](https://github.com/google/wasefire/issues) |
 | [zephyr]   | [![GitHub stars](https://img.shields.io/github/stars/tylerwhall/zephyr-rust)](https://github.com/tylerwhall/zephyr-rust/stargazers) | [![GitHub forks](https://img.shields.io/github/forks/tylerwhall/zephyr-rust)](https://github.com/tylerwhall/zephyr-rust/network) | [![GitHub issues](https://img.shields.io/github/issues/tylerwhall/zephyr-rust)](https://github.com/tylerwhall/zephyr-rust/issues) |
 | [zephyr-project]   | [![GitHub stars](https://img.shields.io/github/stars/zephyrproject-rtos/zephyr-lang-rust)](https://github.com/zephyrproject-rtos/zephyr-lang-rust/stargazers) | [![GitHub forks](https://img.shields.io/github/forks/zephyrproject-rtos/zephyr-lang-rust)](https://github.com/zephyrproject-rtos/zephyr-lang-rust/network) | [![GitHub issues](https://img.shields.io/github/issues/zephyrproject-rtos/zephyr-lang-rust)](https://github.com/zephyrproject-rtos/zephyr-lang-rust/issues) |
@@ -75,6 +77,7 @@ Some of these are not _true_ RTOSs:
 [RTIC]: https://rtic.rs/1/book/en/
 [Tock]: https://www.tockos.org/
 [tornado]: https://github.com/HUST-OS/tornado-os
+[vivoblueos]: https://github.com/vivoblueos/kernel
 [Wasefire]: https://google.github.io/wasefire/
 [zephyr]: https://github.com/tylerwhall/zephyr-rust
 [zephyr-project]: https://github.com/zephyrproject-rtos/zephyr-lang-rust/
